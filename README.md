@@ -36,7 +36,7 @@ Besoin d’un devis gratuit sous 24h ?
 
 ## ⭐ Pourquoi nous choisir ?  
 
-![Nettoyage efficace](https://img.freepik.com/free-photo/cleaning-service-with-man-showing-thumbs-up_23-2149232564.jpg)  
+![WhatsApp Görsel 2025-09-03 saat 08 25 26_2ec52012](https://github.com/user-attachments/assets/17e3e972-be27-4d2d-8175-e9f52c49aabc)
 
 - Professionnalisme et rigueur  
 - Réactivité et devis rapide  
