@@ -16,7 +16,7 @@ Basés à **Albertville (73200)**, nous proposons des prestations adaptées aux 
 
 ## 🌍 Zone desservie  
 
-![WhatsApp Görsel 2025-09-03 saat 08 15 33_d0de4caf](https://github.com/user-attachments/assets/c7f97d83-03c4-4146-afbc-f0117654b13d)
+<img width="960" height="807" alt="image" src="https://github.com/user-attachments/assets/87adb14f-02c5-4b71-9c05-c7bc49bcc17d" />
 
 Nous intervenons à :  
 **Albertville, Chambéry, Aix-les-Bains, Annecy, Moûtiers, Ugine, Montmélian**,  
